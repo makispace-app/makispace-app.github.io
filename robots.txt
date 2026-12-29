@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://makispace-app.github.io/sitemap.xml
