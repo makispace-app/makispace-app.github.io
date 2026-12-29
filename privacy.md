@@ -1,3 +1,6 @@
+---
+canonical_url: https://tinymodestudios.com/makispace/privacy
+---
 [privacy-policy.md](https://github.com/user-attachments/files/33889585/privacy-policy.md)
 # Makispace Privacy Policy
 

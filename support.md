@@ -1,3 +1,6 @@
+---
+canonical_url: https://tinymodestudios.com/makispace/support
+---
 [support.md](https://github.com/user-attachments/files/33889614/support.md)
 # Makispace Support
 
